@@ -1,0 +1,82 @@
+Velvet Ripple Software Licence, version 1.0
+Copyright (c) 2026 Vrishabh Gupta (Velvet Ripple). All rights reserved.
+
+This licence covers Azimuth: its source code, its compiled plugins and
+applications, its interface artwork, and its documentation (together, "the
+Software"). The parts listed under "Third-party components" are not covered by
+this licence; they keep their own licences.
+
+By downloading, installing, building or using the Software you agree to these terms.
+
+1. WHAT YOU MAY DO
+
+   1.1 Use it, for anything. You may install the official builds of the Software
+       on any number of computers you use and use them for any purpose, personal
+       or commercial: recording, mixing, mastering, live performance, sound
+       design, teaching.
+
+   1.2 Keep what you make. Audio you create or process with the Software is yours.
+       No credit, royalty or permission is needed for it.
+
+   1.3 Read the source. Where the source code is published, you may read and study
+       it.
+
+   1.4 Build it for yourself. You may compile the published source, unmodified, to
+       run on computers you use. The result is covered by this licence like an
+       official build.
+
+   1.5 Talk about it. You may review the Software, show it in videos, tutorials and
+       screenshots, and quote short passages of its documentation.
+
+2. WHAT YOU MAY NOT DO
+
+   Unless Vrishabh Gupta gives you written permission, you may not:
+
+   2.1 Modify the Software or make derivative works from it, including translating
+       it, porting it, or using its code, algorithms as expressed in its code,
+       parameter tables, interface artwork or documentation in another product.
+
+   2.2 Copy or redistribute the Software or any part of it, in source or compiled
+       form, modified or not, for free or for money. Point people to the official
+       download page instead.
+
+   2.3 Sell, rent, lease, sublicense or otherwise commercialise the Software itself.
+
+   2.4 Remove or change any copyright notice, credit or licence text in the Software.
+
+   2.5 Present the Software, or any part of it, as your own work, or suggest that
+       you wrote, designed or own it.
+
+   2.6 Use the names "Velvet Ripple", "Azimuth" or the Velvet Ripple emblem for
+       another product, or in a way that suggests a connection with or
+       endorsement by Velvet Ripple.
+
+   2.7 Use the source code, or material generated from it, to train or evaluate a
+       machine-learning model that produces code.
+
+3. THIRD-PARTY COMPONENTS
+
+   - JUCE (https://juce.com), used under a JUCE licence from Raw Material Software.
+   - The typefaces in resources/fonts are under the SIL Open Font License 1.1; their
+     licence texts are included alongside them and continue to apply.
+
+4. NO WARRANTY
+
+   The Software is provided "as is", without warranty of any kind, express or
+   implied, including fitness for a particular purpose. To the extent the law
+   allows, Vrishabh Gupta is not liable for any damage or loss arising from its
+   use, including lost audio, data or income.
+
+5. ENDING THIS LICENCE
+
+   If you break these terms, your licence ends automatically. If you stop within
+   30 days of being told about the breach, and it is your first, your licence
+   continues. When the licence ends you must stop using the Software and delete
+   your copies.
+
+6. GENERAL
+
+   Nothing here limits rights you have by law that cannot be limited (such as fair
+   use or fair dealing). If any part of this licence is found unenforceable, the
+   rest still applies. For permission beyond these terms, contact Velvet Ripple at
+   https://velvetripple.art.
